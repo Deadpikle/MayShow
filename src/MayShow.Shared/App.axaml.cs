@@ -9,7 +9,6 @@ using MayShow;
 using MayShow.Interfaces;
 using MayShow.Views;
 using MayShow.ViewModels;
-using PdfSharp;
 
 namespace MayShow;
 
@@ -34,7 +33,6 @@ public partial class App : Application, ITopLevelGrabber
             _topLevel = TopLevel.GetTopLevel(singleViewPlatform.MainView);
             singleViewPlatform.MainView.DataContext = new MainViewModel(this);
         }
-        PdfSharpLicense.SetAgplLicense();
         base.OnFrameworkInitializationCompleted();
     }
 

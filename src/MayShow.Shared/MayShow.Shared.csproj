@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net11.0;net11.0-ios</TargetFrameworks>
+    <TargetFrameworks>net10.0;net10.0-ios</TargetFrameworks>
     <Nullable>enable</Nullable>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
@@ -57,21 +57,21 @@
       <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
     </PackageReference>
     <PackageReference Include="Tmds.DBus.Protocol" Version="0.21.3" />
-    <PackageReference Include="PDFsharp-MigraDoc" Version="6.5.0" />
+    <PackageReference Include="PDFsharp-MigraDoc" Version="6.2.4" />
     <PackageReference Include="Magick.NET-Q8-AnyCPU" Version="14.17.2" 
-      Condition="'$(TargetFramework)' == 'net11.0' And '$(RuntimeIdentifier)' != 'osx-x64'" />
+      Condition="'$(TargetFramework)' == 'net10.0' And '$(RuntimeIdentifier)' != 'osx-x64'" />
     <!-- DO NOT UPDATE Magick.NET-Q8-x64 BEYOND 14.9.1 OR YOU WILL BREAK macOS MONTEREY USERS -->
     <PackageReference Include="Magick.NET-Q8-x64" Version="14.9.1" 
-      Condition="'$(TargetFramework)' == 'net11.0' And '$(RuntimeIdentifier)' == 'osx-x64'" />
+      Condition="'$(TargetFramework)' == 'net10.0' And '$(RuntimeIdentifier)' == 'osx-x64'" />
     <PackageReference Include="Deadpikle.AvaloniaProgressRing" Version="0.10.11-preview20251127001" />
     <PackageReference Include="DialogHost.Avalonia" Version="0.10.4" />
     <PackageReference Include="Docnet.Core" Version="2.6.0" />
     <PackageReference Include="SixLabors.ImageSharp" Version="3.2.1" />
   </ItemGroup>
-  <ItemGroup Condition="'$(TargetFramework)' == 'net11.0-ios'">
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-ios'">
     <PackageReference Include="Microsoft.Maui.Essentials" Version="11.0.10" />
     <ProjectReference Include="..\MayShow.iOS.Binding\MayShow.iOS.Binding.csproj" />
   </ItemGroup>
-  <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0-ios'">
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-ios'">
   </PropertyGroup>
 </Project>
