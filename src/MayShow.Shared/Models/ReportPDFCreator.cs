@@ -413,7 +413,8 @@ class ReportPDFCreator : ChangeNotifier
                             var otherPdfPageImageHeight = otherPdfPageImage.Height;
                             #endif
                             // resize down until it will fit on the page
-                            while (otherPdfPageImageHeight > remainingHeightPixels || pdfPageImageWidth > maxItemPxWidth)
+                            while (otherPdfPageImageHeight > remainingHeightPixels || 
+                                otherPdfPageImageWidth > maxItemPxWidth)
                             {
                                 otherPdfPageImageHeight = (uint)Math.Floor(otherPdfPageImageHeight * reduceImageSizeAmount);
                                 otherPdfPageImageWidth = (uint)Math.Floor(otherPdfPageImageWidth * reduceImageSizeAmount);
