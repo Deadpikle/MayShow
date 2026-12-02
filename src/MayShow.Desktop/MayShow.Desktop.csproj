@@ -2,7 +2,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <ApplicationManifest>app.manifest</ApplicationManifest>
@@ -12,7 +12,7 @@
     <PublishTrimmed>true</PublishTrimmed>
     <PublishAot Condition="'$(Configuration)' != 'Debug'">true</PublishAot>
     <AssemblyName>MayShow.Desktop</AssemblyName>
-    <AssemblyVersion>1.5.1</AssemblyVersion> <!-- Also update Constants version -->
+    <AssemblyVersion>1.5.2</AssemblyVersion> <!-- Also update Constants version -->
     <ApplicationIcon>MayShow-icon.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
